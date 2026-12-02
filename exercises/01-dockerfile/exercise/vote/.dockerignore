@@ -1,0 +1,11 @@
+# Exclude everything
+*
+
+# Allow only what the Dockerfile copies
+!requirements.txt
+!vote/
+
+# Exclude these inside vote/ too
+**/__pycache__
+**/*.py[cod]
+**/.env*

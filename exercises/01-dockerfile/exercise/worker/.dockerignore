@@ -1,0 +1,12 @@
+# Exclude everything
+*
+
+# Allow only what the build needs
+!go.mod
+!go.sum
+!cmd/
+!internal/
+
+# Not needed in the build
+**/*_test.go
+**/.env*
