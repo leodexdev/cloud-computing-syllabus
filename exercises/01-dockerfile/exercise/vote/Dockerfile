@@ -14,6 +14,10 @@ RUN pip install --no-cache-dir -r requirements.txt
 # Copy only the application code
 COPY vote/ ./vote/
 
+# Version shown on the page, given at build time
+ARG APP_VERSION=dev
+ENV APP_VERSION=$APP_VERSION
+
 # Run as a non-root user
 RUN useradd --uid 1000 --create-home appuser
 USER 1000
